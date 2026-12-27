@@ -19,3 +19,6 @@
 10. [doc_axaone_ai_ops](doc_axaone_ai_ops/) — doc.axaone.ai 域名不存在
 11. [runcrate_ai_ops](runcrate_ai_ops/) — runcrate 登录未完成且无免费额度
 12. [noblehost_cc_ops](noblehost_cc_ops/) — noblehost 面板故障注册未成功
+
+## 2026-12-27 新增
+13. [teleagent_ops](teleagent_ops/) — 星辰超级智能体 TeleAgent（天翼AI，网页端 Windows 云电脑，注册进行中）
